@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a2d42;
+  background: #ebeff3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.wuala-window {
+  border: 1px solid #6f7f8f;
+  background: linear-gradient(#f6f8fa, #e1e8ef);
+  box-shadow: 0 5px 20px rgba(24, 35, 49, 0.25);
+}
+
+.glass-panel {
+  border: 1px solid #a5b0ba;
+  background: linear-gradient(#fefefe, #e8edf2);
+}
+
+.toolbar-button {
+  border: 1px solid #8ea1b3;
+  background: linear-gradient(#fefefe, #dce5ee);
+  border-radius: 4px;
+  padding: 0.3rem 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+}
+
+.toolbar-button:hover {
+  background: linear-gradient(#fefefe, #c9d9e8);
+}
+
+.file-row {
+  border-bottom: 1px solid #d7e0e8;
+}
+
+.file-row:hover {
+  background: #edf4fb;
+}
